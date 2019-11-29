@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+'<!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8"/>
@@ -106,4 +106,4 @@ window.onload=function(){
       this.style.zIndex=++zIndexMax;
     });
   }
-}
+}'
