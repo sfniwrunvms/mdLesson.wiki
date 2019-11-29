@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!/*DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8"/>
@@ -99,7 +99,6 @@ window.onload=function(){
   for(var i=0;i<images.length;i++){
     images[i].addEventListener("click",function(){
       this.style.zIndex=++zIndexMax;
-    });
+    })*/;
   }
 }
-*/
